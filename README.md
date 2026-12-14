@@ -34,8 +34,8 @@ The predictions are then converted into familiar **AQI categories**, making the 
 
 ## Live Website
 
-### [Lahore Air Forecast](https://lahoreairforecast.wixstudio.com/dashboard)
-
+### [Lahore Air Forecast]([https://lahoreairforecast.wixstudio.com/dashboard](https://lahore-air-quality-forecast-project.streamlit.app/))
+*Note*: When opening the website, make sure to reboot the app and refresh the forecast to get the current forecast.
 The website provides:
 
 * Current and forecast air quality information
