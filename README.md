@@ -9,10 +9,10 @@ An end-to-end machine learning project that forecasts **Lahore's PM2.5 air pollu
 
 <br>
 
-[![Live Website](https://img.shields.io/badge/Live_Website-Lahore_Air_Forecast-00C896?style=for-the-badge)](https://lahoreairforecast.wixstudio.com/dashboard)
+[![Live Website](https://img.shields.io/badge/Live_Website-Lahore_Air_Forecast-00C896?style=for-the-badge)](https://lahore-air-quality-forecast-project.streamlit.app/))
 [![Machine Learning](https://img.shields.io/badge/Machine_Learning-Random_Forest-3776AB?style=for-the-badge)](https://scikit-learn.org/)
 [![Built With](https://img.shields.io/badge/Built_With-Python-FFD43B?style=for-the-badge\&logo=python\&logoColor=3776AB)](https://www.python.org/)
-[![Website](https://img.shields.io/badge/Website-Wix_Studio-0C6EFC?style=for-the-badge)](https://www.wix.com/studio)
+[![Website](https://img.shields.io/badge/Website-Streamlit-FF4B4B?style=for-the-badge)](https://streamlit.io)
 
 </p>
 
@@ -34,7 +34,7 @@ The predictions are then converted into familiar **AQI categories**, making the 
 
 ## Live Website
 
-### [Lahore Air Forecast]([https://lahoreairforecast.wixstudio.com/dashboard](https://lahore-air-quality-forecast-project.streamlit.app/))
+### [Lahore Air Forecast](https://lahore-air-quality-forecast-project.streamlit.app/))
 *Note*: When opening the website, make sure to reboot the app and refresh the forecast to get the current forecast.
 The website provides:
 
