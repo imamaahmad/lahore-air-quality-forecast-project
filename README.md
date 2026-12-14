@@ -427,9 +427,7 @@ This project is designed to evolve.
 * [ ] Improve multi day forecasting
 * [ ] Add confidence intervals
 * [ ] Add real time data ingestion
-* [ ] Automate model retraining
 * [ ] Track predictions against actual pollution
-* [ ] Add historical AQI visualizations
 * [ ] Improve mobile experience
 * [ ] Expand beyond Lahore
 
